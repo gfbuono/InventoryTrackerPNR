@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Prom and Wedding Inventory Tracker",
+    "slug": "store-inventory-tracker",
+    "icon": "./assets/images/icon.png",
+    "scheme": "storeinventorytracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Prom and Wedding Inventory Tracker to access the camera so barcodes can be scanned.",
+          "barcodeScannerEnabled": true,
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.example.storeinventorytracker"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.storeinventorytracker"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    }
+  }
+}
